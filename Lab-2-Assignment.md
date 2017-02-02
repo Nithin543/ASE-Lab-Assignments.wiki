@@ -6,6 +6,7 @@
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/Register.png)
 ### Home Page Wire Frame
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/weather.png)
+## Application
 ### Login Page 
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%202/Documentation/login_page.PNG)
 ### Registration Page
