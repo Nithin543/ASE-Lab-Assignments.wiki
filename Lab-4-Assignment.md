@@ -14,6 +14,6 @@
 ### Registration Page
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/nit_reg.PNG)
 ### Registration Validation
-![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/nit_translate.PNG)
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/nit_reg_validation.PNG)
 ### Translation Page
+![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%204/Documentation/nit_translate.PNG)
