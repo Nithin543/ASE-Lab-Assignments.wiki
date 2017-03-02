@@ -8,6 +8,7 @@
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/wf3.PNG) 
 ##Application
 ### Video View
+![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/4.png)
 ### Android Wear Mobile Application
 ![](https://github.com/Nithin543/ASE-Lab-Assignments/blob/master/Lab%20Assignment%206/Documentation/1.PNG)
 ### Smart Watch Application
